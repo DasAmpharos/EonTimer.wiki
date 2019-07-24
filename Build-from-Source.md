@@ -12,7 +12,7 @@ cd EonTimer
 ```
 
 ## Build from the Command Line
-To compile, test, build all jars, distribution zips, and docs use:
+To compile and test use:
 
 ```bash
 ./gradlew build
@@ -21,6 +21,13 @@ To compile, test, build all jars, distribution zips, and docs use:
 The first time you run the build it may take a while to download Gradle and all build dependencies, as well as to run all tests. Once you've bootstrapped a Gradle distribution and downloaded dependencies, those are cached in your `$HOME/.gradle` directory.
 
 Gradle has good incremental build support so run without clean to keep things snappy.
+
+## Running from the Command Line
+To compile, test and run use:
+
+```bash
+./gradlew build run
+```
 
 ## Import Into Your IDE
 Ensure JDK 11 is configured properly in the IDE. Follow instructions for [IntelliJ IDEA](https://github.com/dylmeadows/EonTimer/blob/master/docs/import-into-idea.md).
