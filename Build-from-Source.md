@@ -13,10 +13,13 @@ cd EonTimer
 * Required Dependencies
   * [Qt](https://www.qt.io/download)
   * [SFML](https://www.sfml-dev.org/download/sfml/2.5.1/)
+  * [Python3](https://www.python.org/downloads/windows/) and [qtsass](https://github.com/spyder-ide/qtsass)
   * [Build Tools for Visual Studio](https://visualstudio.microsoft.com/downloads/)
 * Building from Source
 ```bat
-   qmake EonTimer.pro
+   python3 -m qtsass -o resources/styles resources/styles
+   mkdir build && cd build
+   cmake .. -DCMAKE_BUILD_TYPE=Release
    jom -j %NUMBER_OF_PROCESSORS%
 ```
 
@@ -30,7 +33,9 @@ brew link --force qt5
 ```
 * Building from Source
 ```bash
-qmake EonTimer.pro
+python3 -m qtsass -o resources/styles resources/styles
+mkdir build && cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
 make -j $(sysctl -n hw.physicalcpu)
 ```
 
@@ -40,11 +45,13 @@ _Linux builds are made using Ubuntu 18.x_
 ```bash
 sudo add-apt-repository ppa:beineri/opt-qt-5.14.1-bionic
 sudo apt-get update
-sudo apt-get -y install qt514base qt514svg qt514tools libgl1-mesa-dev libsfml-dev
+sudo apt-get -y install build-essential cmake qt514base qt514svg qt514tools libgl1-mesa-dev libsfml-dev python3-pip
 source /opt/qt5*/bin/qt5*-env.sh
 ```
 * Building from Source
 ```bash
-qmake EonTimer.pro
+python3 -m qtsass -o resources/styles resources/styles
+mkdir build && cd build
+cmake .. -DCMAKE_BUILD_TYPE=Release
 make -j $(nproc)
 ```
