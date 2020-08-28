@@ -1,5 +1,7 @@
 _This document describes how to build EonTimer._
 
+* NOTE: This page is a work-in-progress. Please refer to https://github.com/dylmeadows/EonTimer/issues/78 for updates on the status of this page.
+
 ## Before You Start
 To get the source code you will need [Git](https://help.github.com/en/articles/set-up-git).
 ### Getting the Source Code
